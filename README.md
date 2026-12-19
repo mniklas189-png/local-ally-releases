@@ -38,7 +38,8 @@ Fragen, die kein Befehl sind, als Text an den gewählten KI-Anbieter.
 
 Die Downloads enthalten Modelle von Drittanbietern mit ihren eigenen Lizenzen:
 
-- Spracherkennung: [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)-Modelle (Streaming-Zipformer Deutsch/Englisch, Whisper tiny)
+- Spracherkennung Deutsch und Englisch: Kroko ASR Community-Modelle von Banafo ([Kroko-ASR](https://huggingface.co/Banafo/Kroko-ASR), Lizenz CC BY-SA), im [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)-Format
+- Spracherkennung Bosnisch: Whisper tiny von OpenAI (MIT-Lizenz), im sherpa-onnx-Format
 - Stimme: Supertonic 3 (BigScience Open RAIL-M, Lizenztext liegt im Download unter `_internal/models/tts/supertonic-3/LICENSE`)
 
 Der Quellcode von Local Ally ist privat; dieses Repository enthält nur die fertigen Downloads.
