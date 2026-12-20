@@ -275,7 +275,7 @@ Slint
 ==============================================================================
 Made with Slint - https://slint.dev - Copyright SixtyFPS GmbH
 Genutzt unter der Slint Royalty-free Desktop, Mobile, and Web Applications
-License 2.0. Das vorgeschriebene Logo steht auf https://localally.app/
+License 2.0. Das vorgeschriebene Logo steht auf https://localally.app/nutzung.html
 
 # Slint Royalty-free Desktop, Mobile, and Web Applications License
 
