@@ -8,7 +8,8 @@ Website: <https://localally.app/>
 
 ## Herunterladen
 
-Die aktuelle Version liegt unter [Releases](https://github.com/mniklas189-png/local-ally-releases/releases/latest).
+- **Windows:** [Version 0.2.0](https://github.com/mniklas189-png/local-ally-releases/releases/tag/v0.2.0)
+- **Linux:** [Version 0.3.0](https://github.com/mniklas189-png/local-ally-releases/releases/tag/v0.3.0)
 
 ### Windows
 
@@ -19,7 +20,7 @@ Die aktuelle Version liegt unter [Releases](https://github.com/mniklas189-png/lo
 ### Linux
 
 1. `LocalAlly-<version>-linux-x64.zip` herunterladen
-2. Entpacken, z. B. `unzip LocalAlly-0.2.0-linux-x64.zip -d ~/Programme`
+2. Entpacken, z. B. `unzip LocalAlly-0.3.0-linux-x64.zip -d ~/Programme`
 3. `~/Programme/LocalAlly/LocalAlly` starten
 
 Keine Installation, kein Python, kein Konto nötig. Die Sprachmodelle für Deutsch,
