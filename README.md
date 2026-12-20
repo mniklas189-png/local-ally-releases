@@ -57,13 +57,17 @@ Spracherkennung, Programm-Index und Einstellungen bleiben auf deinem PC. Der opt
 **KI-Modus** ist ab Werk aus. Wer ihn mit einem eigenen API-Schlüssel einschaltet, schickt
 Fragen, die kein Befehl sind, als Text an den gewählten KI-Anbieter.
 
-## Enthaltene Modelle
+## Lizenzen
 
-Die Downloads enthalten Modelle von Drittanbietern mit ihren eigenen Lizenzen:
+Local Ally enthält Software und Modelle anderer Urheber. Alle Lizenztexte stehen in
+[THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) und liegen jedem Release bei.
 
-- Spracherkennung Deutsch und Englisch: Kroko ASR Community-Modelle von Banafo ([Kroko-ASR](https://huggingface.co/Banafo/Kroko-ASR), Lizenz CC BY-SA), im [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)-Format
-- Spracherkennung Bosnisch: Whisper tiny von OpenAI (MIT-Lizenz), im sherpa-onnx-Format
-- Audio unter Linux: [PortAudio](https://www.portaudio.com/) 19.7.0 (MIT-Lizenz, Lizenztext unter `_internal/licenses/`)
-- Stimme: Supertonic 3 (BigScience Open RAIL-M, Lizenztext liegt im Download unter `_internal/models/tts/supertonic-3/LICENSE`)
+- Spracherkennung Deutsch und Englisch: [Kroko ASR Community](https://huggingface.co/Banafo/Kroko-ASR) von Banafo, CC BY-SA, im [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)-Format
+- Spracherkennung Bosnisch: Whisper tiny von OpenAI, MIT
+- Stimme: Supertonic 3 von Supertone, BigScience Open RAIL-M. **Wer Local Ally nutzt, muss die Nutzungsbeschränkungen aus „Attachment A“ dieser Lizenz einhalten.**
+- Oberfläche: [Made with Slint](https://slint.dev)
+- pynput, python-xlib und libsndfile: LGPL, unverändert enthalten und austauschbar
+
+Es gelten außerdem die [Nutzungsbedingungen](https://localally.app/nutzung.html).
 
 Der Quellcode von Local Ally ist privat; dieses Repository enthält nur die fertigen Downloads.
